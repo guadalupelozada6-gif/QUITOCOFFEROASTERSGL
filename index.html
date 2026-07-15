@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quito Coffee Roasters | Café de Especialidad</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <h1>☕ Quito Coffee Roasters</h1>
+            <p>Café de especialidad tostado en el corazón del Centro Histórico</p>
+        </div>
+    </header>
+
+    <section class="live-bar">
+        <div class="container">
+            <span id="clima-info">Cargando clima de Quito... ⛅</span> | 
+            <span id="frase-info">"El café ayuda a quien duerme poco y sueña mucho."</span>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="catalog-section">
+            <h2>Nuestro Catálogo Artesanal</h2>
+            <div id="catalog-container" class="grid-catalog">
+                </div>
+        </section>
+
+        <section class="calculator-section">
+            <h2>Calcula tu Pedido & Envío</h2>
+            <form id="shipping-form">
+                <label for="product-select">Selecciona tu Café:</label>
+                <select id="product-select" required>
+                    </select>
+
+                <label for="quantity">Cantidad (Bolsas de 250g):</label>
+                <input type="number" id="quantity" min="1" value="1" required>
+
+                <label for="zone-select">Zona de Entrega en Quito:</label>
+                <select id="zone-select" required>
+                    <option value="centro">Centro Histórico ($1.50)</option>
+                    <option value="norte">Norte (hasta El Condado) ($2.50)</option>
+                    <option value="sur">Sur (hasta Quitumbe) ($3.00)</option>
+                    <option value="valles">Valles (Cumbayá / Tumbaco) ($4.00)</option>
+                </select>
+
+                <button type="button" id="btn-calculate">Calcular Total</button>
+            </form>
+
+            <div id="invoice-result" class="invoice-box hidden">
+                <h3>Resumen de tu Pedido</h3>
+                <p id="invoice-detail"></p>
+                <hr>
+                <p class="total-highlight">Total a Pagar: <span id="invoice-total">$0.00</span></p>
+                <a id="whatsapp-link" href="#" target="_blank" class="btn-whatsapp">Confirmar Pedido por WhatsApp 📱</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Quito Coffee Roasters. Hecho con ❤️ en Ecuador.</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
